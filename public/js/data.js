@@ -167,7 +167,7 @@ const LEAGUE = {
       number: 8,
       title: "Load the Ark, Two by Two",
       airsAt: "2026-11-11T20:00:00-05:00",
-      picks: { mike: "devin", michele: "carter", kelsey: "carter", john: "maggie" },
+      picks: { mike: "devin", michele: "carter", mary: "jelly", kelsey: "carter", john: "maggie" },
     },
   ],
 };
