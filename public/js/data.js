@@ -20,6 +20,7 @@ const LEAGUE = {
     { id: "toka", name: "Toka", color: "#E3B505" },
     { id: "savu", name: "Savu", color: "#7B3FA0" },
     { id: "dina", name: "Dina", color: "#C2187A" },
+    { id: "merged", name: "Tovuto", color: "#1F6FB2" },
   ],
 
   // `tribe` is the starting tribe; `short` is the name shown in tight spaces;
@@ -148,9 +149,25 @@ const LEAGUE = {
     },
     {
       number: 7,
-      title: "You Broke My Heart Like I Was a Girl at the Prom",
+      title: "The Girl at the Prom",
       airsAt: "2026-11-04T20:00:00-05:00",
-      picks: { mike: "thienan", michele: "pinsky", kelsey: "carter", john: "maggie" },
+      picks: { mike: "thienan", annie: "thienan", michele: "pinsky", brandon: "sharonda", mary: "jelly", kelsey: "carter", john: "maggie" },
+      events: [
+        { type: "moveTribe", castaways: ["brady", "carter", "cristian", "devin", "eric", "jelly", "kilby", "kristin", "lewis", "maggie", "pinsky", "sharonda", "thienan"], tribe: "merged" },
+        { type: "individualGame" },
+        { type: "optOut", castaway: "kristin" },
+        { type: "reward", castaways: ["brady", "carter", "devin", "eric", "jelly", "kilby", "lewis", "maggie", "pinsky", "thienan"] },
+        { type: "immunity", castaway: "pinsky" },
+        { type: "votesAgainst", castaway: "brady", count: 9 },
+        { type: "votesAgainst", castaway: "eric", count: 4 },
+        { type: "votedOut", castaway: "brady" },
+      ],
+    },
+    {
+      number: 8,
+      title: "Load the Ark, Two by Two",
+      airsAt: "2026-11-11T20:00:00-05:00",
+      picks: { mike: "devin", michele: "carter", kelsey: "carter", john: "maggie" },
     },
   ],
 };
