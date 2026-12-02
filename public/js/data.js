@@ -213,7 +213,7 @@ const LEAGUE = {
     {
       number: 11,
       airsAt: "2026-12-02T20:00:00-05:00",
-      picks: {},
+      picks: { michele: "pinsky", john: "thienan" },
     },
   ],
 };
