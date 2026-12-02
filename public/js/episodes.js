@@ -275,16 +275,18 @@
   }
 
   // Players ranked by this episode's points, each with their pick. A Probst line
-  // separates the top scorer(s) from everyone else, like the losers of a challenge.
+  // sets the lowest scorer(s) apart, like the losers of a challenge. No line when
+  // everyone ties.
   function playerScores() {
     const ranked = LEAGUE.players
       .map((p) => ({ player: p, pick: episode.picks[p.id], score: episode.playerPoints[p.id] }))
       .sort((a, b) => b.score.total - a.score.total);
-    const topCount = ranked.filter((r) => r.score.total === ranked[0].score.total).length;
+    const lowestTotal = ranked[ranked.length - 1].score.total;
+    const firstLowest = ranked.findIndex((r) => r.score.total === lowestTotal);
     const divider = `<p class="probst-line my-2">Got nothing for you.</p>`;
     return ranked
       .map(({ player, pick, score }, i) =>
-        (i === topCount ? divider : "") +
+        (i === firstLowest && i > 0 ? divider : "") +
         scoreCard({
           id: player.id,
           score,
