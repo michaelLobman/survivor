@@ -214,7 +214,7 @@ const LEAGUE = {
       number: 11,
       title: "My Fangs Feel a Little Sharp Today",
       airsAt: "2026-12-02T20:00:00-05:00",
-      picks: { mike: "devin", annie: "sharonda", michele: "pinsky", mary: "sharonda", kelsey: "cristian", john: "thienan" },
+      picks: { mike: "devin", annie: "sharonda", michele: "pinsky", brandon: "sharonda", mary: "sharonda", kelsey: "cristian", john: "thienan" },
       events: [
         { type: "advantage", castaway: "sharonda" },
         { type: "immunity", castaway: "sharonda" },
